@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://gtg0df2hsngs"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_p8lhb"]
+blend_mode = 1
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0scr6"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_p8lhb")
+position = Vector2(-1.19209e-07, 1.19209e-07)
+scale = Vector2(3.5, 2.5)
+texture = SubResource("PlaceholderTexture2D_0scr6")
